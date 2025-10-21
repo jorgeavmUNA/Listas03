@@ -28,5 +28,5 @@ int main()
         clist.printList();
     }
     return 0;
-}
+}// Salida esperada: Ejecución del destructor 
 
